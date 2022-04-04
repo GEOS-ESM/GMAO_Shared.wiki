@@ -17,9 +17,9 @@ This tool includes a group of files:
 7. regrid_catchment.py -- regrid catchment restarts
 8. regrid_analysis.py -- regrid analysis restarts
 
-To run this tool, users need to source g5_modules and module load module load python/GEOSpyD/Min4.9.2_py3.9
+To run this tool, users need to source g5_modules and load module load python/GEOSpyD/Min4.9.2_py3.9 .
 To prepare for the restart files, users should copy the upper air restarts, surface restarts
-and analysis restarts to 'upperair', 'surface' and 'analysis' sub-directories of rst_dir respectively. If the restarts are from MERRA-2, this step is omitted.
+and analysis restarts to 'upperair', 'surface' and 'analysis' sub-directories of rst_dir, respectively. If the restarts are from MERRA-2, this step is omitted.
 There are two ways to use this script to regrid restarts. 
 1. Use questionary to convert template regrid_params.tpl to regrid_params.ymal and regrid. 
    ./regrid.py 
