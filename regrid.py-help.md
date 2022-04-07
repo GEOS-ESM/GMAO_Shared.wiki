@@ -1,3 +1,4 @@
+
 1. Must be able to regrid individual restart
 2. Must be able to regrid whole set GEOS restarts
 3. Must use yaml config file as input
@@ -5,7 +6,7 @@
 5. Must be a script that combines wizard and regrid.py
 6. Wizard must provide sensible default parameters for all regriders
 
-Now the python version of regrid tool is ready for test.
+Now the python version of regrid tool is ready for test.( branch feature/wjiang/add_regrid_py)
 This tool includes a group of files:
 
 1. regrid.py -- main driver
