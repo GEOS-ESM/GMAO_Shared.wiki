@@ -21,9 +21,11 @@ To run this tool, users need to source g5_modules and load module load python/GE
 To prepare for the restart files, users should copy the upper air restarts, surface restarts
 and analysis restarts to 'upperair', 'surface' and 'analysis' sub-directories of rst_dir, respectively. If the restarts are from MERRA-2, this step is omitted.
 There are two ways to use this script to regrid restarts. 
-1. Use questionary to convert template regrid_params.tpl to regrid_params.ymal and regrid. 
+1. Use questionary to convert template regrid_params.tpl to regrid_params.ymal and regrid.
+
    ./regrid.py 
-2. Use a config file to regrid: 
+2. Use a config file to regrid.
+ 
    ./regrid.py -c my_config.yaml 
 3. Users can regrid individual groups of restart files by running regrid_upper.py, regrid_lake_landice_saltwater.py, regrid_analysis.py and regrid_catchment.py. Those scripts use regrid_params.yaml and regrid.
 
