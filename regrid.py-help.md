@@ -15,7 +15,7 @@ This tool includes a group of files:
 4. regrid_params.tpl -- template for regrid_param.py to generate config yaml file
 5. regrid_upper.py -- regrid upper air restarts
 6. regrid_lake_landice_saltwater.py -- regrid lake, landice and saltwater
-7. regrid_catchment.py -- regrid catchment restarts
+7. regrid_catchANDcn.py -- regrid catchment or catchmentCN restarts
 8. regrid_analysis.py -- regrid analysis restarts
 
 To run this tool, users need to source g5_modules and load module load python/GEOSpyD/Min4.9.2_py3.9 .
@@ -29,5 +29,11 @@ There are two ways to use this script to regrid restarts.
  
    ./regrid.py -c my_config.yaml 
 3. Users can regrid individual groups of restart files by running regrid_upper.py, regrid_lake_landice_saltwater.py, regrid_analysis.py and regrid_catchment.py. Those scripts use regrid_params.yaml and regrid.
+
+How to test or debug regrid.py
+1) each file can be run and tested
+2) regrid_questions.py generates a file raw_answers.yaml from questionnaire
+3) regrid_params.py uses the files raw_answers.yaml and regrid_params.tpl to generate a file regrid_params.yaml
+4) with regrid_params.yaml, regrid_analysis.py, regrid_catchANDcn.py, regrid_lake_landice_saltwater.py, regrid_upper.py can be run and tested independently.
 
 
