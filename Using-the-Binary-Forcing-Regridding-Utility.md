@@ -4,7 +4,7 @@ GMAO_Shared has a utility program regrid_forcing_esmf.x that is used to regrid f
 This utility have be given an input file and an rc file and will regrid it.
 
 # Resource File
-
+The program assumes you have a resource file named REGRID_FORCING.rc of which an example can be found in the net section. This is in the standard ESMF config config format.
 
 
 # Example Resource File
