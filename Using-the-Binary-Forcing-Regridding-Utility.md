@@ -10,8 +10,8 @@ The program assumes you have a resource file named REGRID_FORCING.rc of which an
 # Example Resource File
 ```
 INPUT_FILE: merra2_2022.data
-
 OUTPUT_FILE: regridded_sst_2022.data
+
 NX: 1
 NY: 1
 INPUT_GRIDNAME: PE2880x1440-DE
