@@ -1,5 +1,5 @@
 # Overview
-GMAO_Shared has a utility program regrid_forcing_esmf.x that is used to regrid files in the MAPL binary forcing format to a different grid. The MAPL binary forcing format consists of an unformatted file consist of repeated records consisting of 1 record that is read a size 14 real array that contains the start/end time of the valid range of the data in the next record. The next record is read as a real 1D array that is of the size of the grid or tile, whatever is appropriate for the data.
+GMAO_Shared has a utility program regrid_forcing_esmf.x that is used to regrid files in the MAPL binary forcing format to a different grid. The MAPL binary forcing format consists of an unformatted file consist of pairs of repeated records consisting of 1 record that is read a size 14 real array that contains the start/end time of the valid range of the data in the next record. The next record is read as a real 1D array that is of the size of the grid or tile, whatever is appropriate for the data.
 
 This utility have be given an input file and an rc file and will regrid it.
 
@@ -32,7 +32,7 @@ PE360x180-DE.DATELINE: 'DE'
 PE360x180-DE.NX: 1
 PE360x180-DE.NY: 1
 
-
+#The next two parameters would only be needed if you wanted a subset of the input file
 #START_DATE: 202020101
 #END_DATE: 202221231
 FIX_FRACTION: .false.
