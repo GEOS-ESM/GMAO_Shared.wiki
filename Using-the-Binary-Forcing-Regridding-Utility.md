@@ -35,6 +35,7 @@ PE360x180-DE.NY: 1
 #The next two parameters would only be needed if you wanted a subset of the input file
 #START_DATE: 202020101
 #END_DATE: 202221231
+
 #This parameter will reset a variable to be between 0 and 1 if it falls outside
 #useful for ice fractions if there are floating point round off issues
 FIX_FRACTION: .false.
